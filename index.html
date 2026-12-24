@@ -1,1 +1,247 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#171614">
+<meta name="description" content="J J Kuraloviya - Professional Model Portfolio">
+<title>J J Kuraloviya | Model Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+--black:#171614;
+--cream:#f4f0e9;
+--gold:#b99b70;
+--muted:#bdb4a8;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--black);color:var(--cream);font-family:'DM Sans',sans-serif}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1160px,calc(100% - 40px));margin:auto}
+
+nav{
+height:80px;display:flex;align-items:center;
+justify-content:space-between;border-bottom:1px solid #393630
+}
+.logo{font-family:'Playfair Display',serif;letter-spacing:4px;font-size:17px}
+.links{display:flex;gap:25px;font-size:10px;letter-spacing:2px;text-transform:uppercase}
+.links a:hover{color:var(--gold)}
+
+.hero{
+min-height:680px;display:grid;
+grid-template-columns:1fr 1fr;gap:7%;
+align-items:center;padding:70px 0
+}
+.eyebrow{color:var(--gold);font-size:10px;letter-spacing:4px;text-transform:uppercase}
+h1{
+font-family:'Playfair Display',serif;
+font-size:clamp(60px,8vw,110px);
+line-height:.95;font-weight:400;margin:25px 0
+}
+h1 span{color:var(--gold)}
+.hero p{color:var(--muted);font-size:14px;line-height:2;max-width:430px}
+.btn{
+display:inline-block;background:var(--cream);color:var(--black);
+padding:16px 25px;font-size:10px;letter-spacing:2px;
+text-transform:uppercase;margin-top:30px
+}
+.hero-image{height:550px;background:#302d28;overflow:hidden}
+.hero-image img{width:100%;height:100%;object-fit:cover}
+.placeholder{
+height:100%;display:flex;align-items:center;justify-content:center;
+text-align:center;color:var(--gold);padding:25px;
+font-family:'Playfair Display',serif;font-size:26px
+}
+
+section{padding:100px 0;border-top:1px solid #393630}
+h2{font-family:'Playfair Display',serif;font-size:clamp(42px,6vw,70px);font-weight:400;margin:15px 0 35px}
+.about{
+display:grid;grid-template-columns:.7fr 1.3fr;gap:10%;
+}
+.about p{
+font-family:'Playfair Display',serif;
+font-size:clamp(24px,3vw,38px);line-height:1.5
+}
+.about em{color:var(--gold);font-style:normal}
+
+.details{
+display:grid;grid-template-columns:repeat(4,1fr);
+margin-top:50px;border:1px solid #393630
+}
+.detail{padding:23px;border-right:1px solid #393630}
+.detail small{display:block;color:var(--gold);font-size:9px;letter-spacing:2px;text-transform:uppercase;margin-bottom:12px}
+.detail strong{font-size:12px;font-weight:500}
+
+.gallery{
+display:grid;grid-template-columns:repeat(3,1fr);gap:16px;
+align-items:start
+}
+.gallery img{width:100%;height:420px;object-fit:cover;background:#302d28}
+.gallery img:nth-child(2){margin-top:50px}
+
+.categories{
+display:grid;grid-template-columns:1fr 1fr;gap:0 40px
+}
+.categories div{
+padding:25px 0;border-bottom:1px solid #393630;
+font-family:'Playfair Display',serif;font-size:24px
+}
+.categories span{float:right;color:var(--gold);font:10px 'DM Sans',sans-serif}
+
+.contact{background:var(--cream);color:var(--black)}
+.contact .eyebrow{color:#92734c}
+.contact p{color:#625c53;line-height:2;max-width:500px;font-size:14px}
+.contact-links{display:flex;gap:15px;flex-wrap:wrap;margin-top:30px}
+.contact-links a{border:1px solid #b8afa3;padding:15px 20px;font-size:10px;letter-spacing:2px;text-transform:uppercase}
+footer{padding:25px 0;color:#958d81;font-size:10px;letter-spacing:2px;display:flex;justify-content:space-between}
+
+@media(max-width:760px){
+.wrap{width:calc(100% - 32px)}
+nav{height:70px}
+.logo{font-size:13px}
+.links{gap:12px;font-size:8px}
+.hero{grid-template-columns:1fr;gap:30px;padding:45px 0}
+.hero-image{height:450px;grid-row:1}
+.hero-content{grid-row:2}
+h1{font-size:68px}
+section{padding:70px 0}
+.about{grid-template-columns:1fr;gap:25px}
+.details{grid-template-columns:1fr 1fr}
+.detail{border-bottom:1px solid #393630}
+.gallery{grid-template-columns:1fr 1fr;gap:10px}
+.gallery img{height:300px}
+.gallery img:nth-child(2){margin-top:25px}
+.categories{grid-template-columns:1fr}
+.categories div{font-size:21px}
+footer{flex-direction:column;gap:12px}
+}
+</style>
+</head>
+
+<body>
+
+<header class="wrap">
+<nav>
+<a class="logo" href="#">KURALOVIYA</a>
+<div class="links">
+<a href="#about">About</a>
+<a href="#portfolio">Portfolio</a>
+<a href="#modelling">Modelling</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+</header>
+
+<main>
+
+<div class="wrap hero">
+<div class="hero-content">
+<div class="eyebrow">Model Portfolio · Erode, India</div>
+<h1>J J<br><span>Kuraloviya</span></h1>
+<p>
+Fashion graduate. Emerging model.
+Passionate about fashion, creative expression,
+confident movement and the art of storytelling.
+</p>
+<a href="#portfolio" class="btn">Explore Portfolio</a>
+</div>
+
+<div class="hero-image">
+<img src="images/hero.jpg" alt="Kuraloviya portrait">
+</div>
+</div>
+
+<section id="about">
+<div class="wrap">
+<div class="eyebrow">01 — Introduction</div>
+<h2>About Kuraloviya</h2>
+
+<div class="about">
+<div class="eyebrow">THE MODEL</div>
+<p>
+"I believe fashion is a language of
+<em>confidence, creativity and individuality.</em>
+I am beginning my modelling journey with
+dedication, passion and a love for expression."
+</p>
+</div>
+
+<div class="details">
+<div class="detail"><small>Location</small><strong>Erode, Tamil Nadu</strong></div>
+<div class="detail"><small>Height</small><strong>153 cm</strong></div>
+<div class="detail"><small>Education</small><strong>Fashion Graduate</strong></div>
+<div class="detail"><small>Languages</small><strong>Tamil & English</strong></div>
+</div>
+</div>
+</section>
+
+<section id="portfolio">
+<div class="wrap">
+<div class="eyebrow">02 — Selected Frames</div>
+<h2>Portfolio</h2>
+
+<div class="gallery">
+<img src="images/photo-01.jpg" alt="Portfolio photograph 1">
+<img src="images/photo-02.jpg" alt="Portfolio photograph 2">
+<img src="images/photo-03.jpg" alt="Portfolio photograph 3">
+</div>
+</div>
+</section>
+
+<section id="modelling">
+<div class="wrap">
+<div class="eyebrow">03 — Areas of Interest</div>
+<h2>Modelling</h2>
+
+<div class="categories">
+<div>Fashion Modelling <span>01</span></div>
+<div>Commercial Modelling <span>02</span></div>
+<div>Traditional Modelling <span>03</span></div>
+<div>Western Modelling <span>04</span></div>
+<div>Bridal Modelling <span>05</span></div>
+<div>Jewellery Modelling <span>06</span></div>
+<div>Beauty & Lifestyle <span>07</span></div>
+<div>Runway / Ramp Walk <span>08</span></div>
+<div>Brand Promotions <span>09</span></div>
+<div>Professional Photoshoots <span>10</span></div>
+</div>
+
+<div class="details">
+<div class="detail"><small>Experience</small><strong>Fresher</strong></div>
+<div class="detail"><small>Previous Work</small><strong>Photoshoots</strong></div>
+<div class="detail"><small>Participation</small><strong>Fashion Shows</strong></div>
+<div class="detail"><small>Talents</small><strong>Drawing & Dancing</strong></div>
+</div>
+</div>
+</section>
+
+<section class="contact" id="contact">
+<div class="wrap">
+<div class="eyebrow">04 — Get In Touch</div>
+<h2>Let's Create<br>Together.</h2>
+<p>
+Available for fashion shows, modelling opportunities,
+photoshoots, brand promotions and creative collaborations.
+</p>
+
+<div class="contact-links">
+<a href="mailto:jjkuraloviya@gmail.com">Email</a>
+<a href="https://www.instagram.com/Kuraloviya_01/" target="_blank">Instagram</a>
+</div>
+</div>
+</section>
+
+</main>
+
+<footer class="wrap">
+<span>© 2026 J J KURALOVIYA</span>
+<span>MODEL PORTFOLIO</span>
+</footer>
+
+</body>
+</html>
+
