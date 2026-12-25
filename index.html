@@ -4,244 +4,888 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#171614">
-<meta name="description" content="J J Kuraloviya - Professional Model Portfolio">
+<meta name="theme-color" content="#21142e">
 <title>J J Kuraloviya | Model Portfolio</title>
+<meta name="description" content="Explore the fashion and modelling portfolio of J J Kuraloviya. Fashion, commercial, traditional and lifestyle modelling.">
 
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
-:root{
---black:#171614;
---cream:#f4f0e9;
---gold:#b99b70;
---muted:#bdb4a8;
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{background:var(--black);color:var(--cream);font-family:'DM Sans',sans-serif}
-a{color:inherit;text-decoration:none}
-.wrap{width:min(1160px,calc(100% - 40px));margin:auto}
-
-nav{
-height:80px;display:flex;align-items:center;
-justify-content:space-between;border-bottom:1px solid #393630
-}
-.logo{font-family:'Playfair Display',serif;letter-spacing:4px;font-size:17px}
-.links{display:flex;gap:25px;font-size:10px;letter-spacing:2px;text-transform:uppercase}
-.links a:hover{color:var(--gold)}
-
-.hero{
-min-height:680px;display:grid;
-grid-template-columns:1fr 1fr;gap:7%;
-align-items:center;padding:70px 0
-}
-.eyebrow{color:var(--gold);font-size:10px;letter-spacing:4px;text-transform:uppercase}
-h1{
-font-family:'Playfair Display',serif;
-font-size:clamp(60px,8vw,110px);
-line-height:.95;font-weight:400;margin:25px 0
-}
-h1 span{color:var(--gold)}
-.hero p{color:var(--muted);font-size:14px;line-height:2;max-width:430px}
-.btn{
-display:inline-block;background:var(--cream);color:var(--black);
-padding:16px 25px;font-size:10px;letter-spacing:2px;
-text-transform:uppercase;margin-top:30px
-}
-.hero-image{height:550px;background:#302d28;overflow:hidden}
-.hero-image img{width:100%;height:100%;object-fit:cover}
-.placeholder{
-height:100%;display:flex;align-items:center;justify-content:center;
-text-align:center;color:var(--gold);padding:25px;
-font-family:'Playfair Display',serif;font-size:26px
+:root {
+  --purple: #7040A0;
+  --purple-dark: #21142E;
+  --purple-light: #F2EAF8;
+  --white: #FFFFFF;
+  --black: #151218;
+  --grey: #77717D;
+  --line: #E9E2EF;
 }
 
-section{padding:100px 0;border-top:1px solid #393630}
-h2{font-family:'Playfair Display',serif;font-size:clamp(42px,6vw,70px);font-weight:400;margin:15px 0 35px}
-.about{
-display:grid;grid-template-columns:.7fr 1.3fr;gap:10%;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
-.about p{
-font-family:'Playfair Display',serif;
-font-size:clamp(24px,3vw,38px);line-height:1.5
-}
-.about em{color:var(--gold);font-style:normal}
 
-.details{
-display:grid;grid-template-columns:repeat(4,1fr);
-margin-top:50px;border:1px solid #393630
-}
-.detail{padding:23px;border-right:1px solid #393630}
-.detail small{display:block;color:var(--gold);font-size:9px;letter-spacing:2px;text-transform:uppercase;margin-bottom:12px}
-.detail strong{font-size:12px;font-weight:500}
+html { scroll-behavior: smooth; }
 
-.gallery{
-display:grid;grid-template-columns:repeat(3,1fr);gap:16px;
-align-items:start
+body {
+  background: var(--white);
+  color: var(--black);
+  font-family: 'DM Sans', sans-serif;
+  line-height: 1.7;
+  overflow-x: hidden;
 }
-.gallery img{width:100%;height:420px;object-fit:cover;background:#302d28}
-.gallery img:nth-child(2){margin-top:50px}
 
-.categories{
-display:grid;grid-template-columns:1fr 1fr;gap:0 40px
+a { text-decoration: none; color: inherit; }
+
+.container {
+  width: min(1160px, 88%);
+  margin: auto;
 }
-.categories div{
-padding:25px 0;border-bottom:1px solid #393630;
-font-family:'Playfair Display',serif;font-size:24px
+
+.eyebrow {
+  color: var(--purple);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
 }
-.categories span{float:right;color:var(--gold);font:10px 'DM Sans',sans-serif}
 
-.contact{background:var(--cream);color:var(--black)}
-.contact .eyebrow{color:#92734c}
-.contact p{color:#625c53;line-height:2;max-width:500px;font-size:14px}
-.contact-links{display:flex;gap:15px;flex-wrap:wrap;margin-top:30px}
-.contact-links a{border:1px solid #b8afa3;padding:15px 20px;font-size:10px;letter-spacing:2px;text-transform:uppercase}
-footer{padding:25px 0;color:#958d81;font-size:10px;letter-spacing:2px;display:flex;justify-content:space-between}
+.section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(36px, 5vw, 56px);
+  line-height: 1.15;
+  font-weight: 500;
+  margin: 12px 0 18px;
+}
 
-@media(max-width:760px){
-.wrap{width:calc(100% - 32px)}
-nav{height:70px}
-.logo{font-size:13px}
-.links{gap:12px;font-size:8px}
-.hero{grid-template-columns:1fr;gap:30px;padding:45px 0}
-.hero-image{height:450px;grid-row:1}
-.hero-content{grid-row:2}
-h1{font-size:68px}
-section{padding:70px 0}
-.about{grid-template-columns:1fr;gap:25px}
-.details{grid-template-columns:1fr 1fr}
-.detail{border-bottom:1px solid #393630}
-.gallery{grid-template-columns:1fr 1fr;gap:10px}
-.gallery img{height:300px}
-.gallery img:nth-child(2){margin-top:25px}
-.categories{grid-template-columns:1fr}
-.categories div{font-size:21px}
-footer{flex-direction:column;gap:12px}
+.section-intro {
+  max-width: 590px;
+  color: var(--grey);
+  font-size: 15px;
+}
+
+/* NAVIGATION */
+
+header {
+  background: rgba(255,255,255,.96);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid var(--line);
+  backdrop-filter: blur(12px);
+}
+
+.nav {
+  min-height: 78px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+}
+
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 25px;
+  color: var(--purple-dark);
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.logo span { color: var(--purple); }
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.nav-links a:hover { color: var(--purple); }
+
+.nav-cta {
+  background: var(--purple);
+  color: white;
+  padding: 11px 20px;
+  border-radius: 3px;
+}
+
+/* HERO */
+
+.hero {
+  background: var(--purple-dark);
+  color: white;
+  padding: 75px 0;
+  overflow: hidden;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.05fr .95fr;
+  align-items: center;
+  gap: 65px;
+}
+
+.hero .eyebrow { color: #D7B9F1; }
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(52px, 7vw, 88px);
+  font-weight: 500;
+  line-height: 1.02;
+  margin: 22px 0;
+  letter-spacing: -2px;
+}
+
+.hero h1 span {
+  color: #C69BEF;
+  font-style: italic;
+}
+
+.hero-description {
+  color: #D5C9DE;
+  max-width: 450px;
+  font-size: 15px;
+  margin-bottom: 30px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  padding: 14px 25px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  border: 1px solid var(--purple);
+  transition: .3s;
+}
+
+.button-primary {
+  background: var(--purple);
+  color: white;
+}
+
+.button-outline {
+  color: white;
+  border-color: #8C70A2;
+}
+
+.button:hover {
+  transform: translateY(-3px);
+  background: white;
+  color: var(--purple-dark);
+}
+
+.hero-image {
+  position: relative;
+  max-width: 440px;
+  width: 100%;
+  justify-self: end;
+}
+
+.hero-image::before {
+  content: "";
+  position: absolute;
+  inset: -14px 14px 14px -14px;
+  border: 1px solid #A982CB;
+  z-index: 0;
+}
+
+.hero-image img {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 570px;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+/* INTRO STRIP */
+
+.info-strip {
+  background: var(--purple-light);
+  padding: 23px 0;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  text-align: center;
+}
+
+.info-item {
+  border-right: 1px solid #D9CBE4;
+}
+
+.info-item:last-child { border: 0; }
+
+.info-item strong {
+  display: block;
+  color: var(--purple-dark);
+  font-family: 'Playfair Display', serif;
+  font-size: 20px;
+}
+
+.info-item span {
+  font-size: 10px;
+  color: var(--grey);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+/* ABOUT */
+
+.about {
+  padding: 110px 0;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: .8fr 1.2fr;
+  gap: 85px;
+  align-items: center;
+}
+
+.about-mark {
+  background: var(--purple);
+  min-height: 370px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  padding: 35px;
+  text-align: center;
+}
+
+.about-mark span {
+  font-family: 'Playfair Display', serif;
+  font-size: 90px;
+  line-height: 1;
+}
+
+.about-mark p {
+  font-size: 11px;
+  letter-spacing: 3px;
+  margin-top: 18px;
+}
+
+.about-text p {
+  color: var(--grey);
+  font-size: 15px;
+  margin: 15px 0;
+}
+
+.profile-details {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px 25px;
+  margin-top: 28px;
+}
+
+.detail {
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 12px;
+}
+
+.detail small {
+  display: block;
+  color: var(--purple);
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.detail strong {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* PORTFOLIO */
+
+.portfolio {
+  padding: 100px 0;
+  background: #F8F6FA;
+}
+
+.section-heading {
+  margin-bottom: 45px;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: 1.15fr .85fr 1fr;
+  grid-template-rows: 260px 260px;
+  gap: 18px;
+}
+
+.gallery-item {
+  overflow: hidden;
+  background: #E8E0EF;
+  position: relative;
+}
+
+.gallery-item:first-child {
+  grid-row: span 2;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform .6s ease;
+}
+
+.gallery-item:hover img {
+  transform: scale(1.05);
+}
+
+.gallery-caption {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 30px 18px 16px;
+  background: linear-gradient(transparent, rgba(20,10,30,.75));
+  color: white;
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+/* CATEGORIES */
+
+.categories {
+  padding: 100px 0;
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-top: 38px;
+}
+
+.category {
+  border: 1px solid var(--line);
+  padding: 28px 24px;
+  background: white;
+  transition: .3s;
+}
+
+.category:hover {
+  border-color: var(--purple);
+  background: var(--purple-light);
+  transform: translateY(-4px);
+}
+
+.category-number {
+  color: var(--purple);
+  font-family: 'Playfair Display', serif;
+  font-size: 28px;
+}
+
+.category h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 21px;
+  font-weight: 500;
+  margin: 8px 0;
+}
+
+.category p {
+  color: var(--grey);
+  font-size: 13px;
+}
+
+/* EXPERIENCE */
+
+.experience {
+  padding: 90px 0;
+  background: var(--purple-dark);
+  color: white;
+  text-align: center;
+}
+
+.experience .eyebrow { color: #D7B9F1; }
+
+.experience .section-title { color: white; }
+
+.experience p {
+  max-width: 650px;
+  margin: auto;
+  color: #D5C9DE;
+  font-size: 15px;
+}
+
+/* CONTACT */
+
+.contact {
+  padding: 105px 0;
+  text-align: center;
+}
+
+.contact .section-intro {
+  margin: 0 auto 30px;
+}
+
+.contact-box {
+  max-width: 620px;
+  margin: 35px auto 0;
+  padding: 35px;
+  background: var(--purple-light);
+}
+
+.contact-box a {
+  display: block;
+  margin: 13px 0;
+  color: var(--purple-dark);
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.contact-box a:hover { color: var(--purple); }
+
+/* FOOTER */
+
+footer {
+  background: #151218;
+  color: white;
+  padding: 30px 0;
+  text-align: center;
+}
+
+.footer-line {
+  width: 45px;
+  height: 2px;
+  background: #A982CB;
+  margin: 0 auto 18px;
+}
+
+footer p {
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  color: #D9C9E8;
+  text-transform: uppercase;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 850px) {
+  .nav-links { gap: 14px; font-size: 10px; }
+  .hero-grid { gap: 35px; }
+  .hero-image img { height: 480px; }
+  .about-grid { gap: 40px; }
+  .gallery { grid-template-rows: 220px 220px; }
+}
+
+@media(max-width: 650px) {
+  .container { width: 90%; }
+
+  .nav {
+    min-height: 68px;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 12px 0;
+    gap: 12px;
+  }
+
+  .logo { font-size: 23px; }
+
+  .nav-links {
+    width: 100%;
+    justify-content: center;
+    gap: 17px;
+    font-size: 9px;
+    flex-wrap: wrap;
+  }
+
+  .nav-cta { display: none; }
+
+  .hero { padding: 55px 0 65px; }
+
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 42px;
+  }
+
+  .hero h1 {
+    font-size: clamp(50px, 14vw, 70px);
+  }
+
+  .hero-image {
+    justify-self: center;
+    max-width: 390px;
+  }
+
+  .hero-image img { height: 470px; }
+
+  .info-item strong { font-size: 16px; }
+  .info-item span { font-size: 8px; letter-spacing: 1px; }
+
+  .about, .portfolio, .categories, .contact {
+    padding: 75px 0;
+  }
+
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .about-mark { min-height: 230px; }
+  .about-mark span { font-size: 70px; }
+
+  .profile-details { gap: 15px; }
+
+  .gallery {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 300px 200px 200px;
+    gap: 10px;
+  }
+
+  .gallery-item:first-child {
+    grid-column: span 2;
+    grid-row: auto;
+  }
+
+  .category-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  .category { padding: 20px 15px; }
+  .category h3 { font-size: 18px; }
+
+  .experience { padding: 75px 0; }
+
+  .contact-box { padding: 25px 16px; }
+}
+
+@media(max-width: 380px) {
+  .nav-links { gap: 10px; }
+  .hero-buttons { flex-direction: column; }
+  .button { width: 100%; }
+  .category-grid { grid-template-columns: 1fr; }
 }
 </style>
 </head>
 
 <body>
 
-<header class="wrap">
-<nav>
-<a class="logo" href="#">KURALOVIYA</a>
-<div class="links">
-<a href="#about">About</a>
-<a href="#portfolio">Portfolio</a>
-<a href="#modelling">Modelling</a>
-<a href="#contact">Contact</a>
-</div>
-</nav>
+<header>
+  <div class="container nav">
+    <a class="logo" href="#home">K<span>.</span></a>
+
+    <nav class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#categories">Expertise</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <a href="#contact" class="nav-cta">Bookings</a>
+  </div>
 </header>
 
 <main>
 
-<div class="wrap hero">
-<div class="hero-content">
-<div class="eyebrow">Model Portfolio · Erode, India</div>
-<h1>J J<br><span>Kuraloviya</span></h1>
-<p>
-Fashion graduate. Emerging model.
-Passionate about fashion, creative expression,
-confident movement and the art of storytelling.
-</p>
-<a href="#portfolio" class="btn">Explore Portfolio</a>
-</div>
+<section class="hero" id="home">
+  <div class="container hero-grid">
 
-<div class="hero-image">
-<img src="images/hero.jpg" alt="Kuraloviya portrait">
-</div>
-</div>
+    <div>
+      <p class="eyebrow">Fashion · Expression · Confidence</p>
 
-<section id="about">
-<div class="wrap">
-<div class="eyebrow">01 — Introduction</div>
-<h2>About Kuraloviya</h2>
+      <h1>
+        Beyond<br>
+        The <span>Frame.</span>
+      </h1>
 
-<div class="about">
-<div class="eyebrow">THE MODEL</div>
-<p>
-"I believe fashion is a language of
-<em>confidence, creativity and individuality.</em>
-I am beginning my modelling journey with
-dedication, passion and a love for expression."
-</p>
-</div>
+      <p class="hero-description">
+        A fashion graduate with a passion for modelling,
+        creative expression and the art of bringing every
+        frame to life.
+      </p>
 
-<div class="details">
-<div class="detail"><small>Location</small><strong>Erode, Tamil Nadu</strong></div>
-<div class="detail"><small>Height</small><strong>153 cm</strong></div>
-<div class="detail"><small>Education</small><strong>Fashion Graduate</strong></div>
-<div class="detail"><small>Languages</small><strong>Tamil & English</strong></div>
-</div>
-</div>
+      <div class="hero-buttons">
+        <a href="#portfolio" class="button button-primary">Explore Portfolio</a>
+        <a href="#contact" class="button button-outline">Get In Touch</a>
+      </div>
+    </div>
+
+    <div class="hero-image">
+      <img src="images/hero.jpg"
+           alt="Model portfolio portrait"
+           onerror="this.style.visibility='hidden'">
+    </div>
+
+  </div>
 </section>
 
-<section id="portfolio">
-<div class="wrap">
-<div class="eyebrow">02 — Selected Frames</div>
-<h2>Portfolio</h2>
+<section class="info-strip">
+  <div class="container info-grid">
 
-<div class="gallery">
-<img src="images/photo-01.jpg" alt="Portfolio photograph 1">
-<img src="images/photo-02.jpg" alt="Portfolio photograph 2">
-<img src="images/photo-03.jpg" alt="Portfolio photograph 3">
-</div>
-</div>
+    <div class="info-item">
+      <strong>Erode</strong>
+      <span>Based In</span>
+    </div>
+
+    <div class="info-item">
+      <strong>Fashion</strong>
+      <span>Background</span>
+    </div>
+
+    <div class="info-item">
+      <strong>Runway</strong>
+      <span>Passion</span>
+    </div>
+
+  </div>
 </section>
 
-<section id="modelling">
-<div class="wrap">
-<div class="eyebrow">03 — Areas of Interest</div>
-<h2>Modelling</h2>
+<section class="about" id="about">
+  <div class="container about-grid">
 
-<div class="categories">
-<div>Fashion Modelling <span>01</span></div>
-<div>Commercial Modelling <span>02</span></div>
-<div>Traditional Modelling <span>03</span></div>
-<div>Western Modelling <span>04</span></div>
-<div>Bridal Modelling <span>05</span></div>
-<div>Jewellery Modelling <span>06</span></div>
-<div>Beauty & Lifestyle <span>07</span></div>
-<div>Runway / Ramp Walk <span>08</span></div>
-<div>Brand Promotions <span>09</span></div>
-<div>Professional Photoshoots <span>10</span></div>
-</div>
+    <div class="about-mark">
+      <span>JJ</span>
+      <p>STYLE · ART · IDENTITY</p>
+    </div>
 
-<div class="details">
-<div class="detail"><small>Experience</small><strong>Fresher</strong></div>
-<div class="detail"><small>Previous Work</small><strong>Photoshoots</strong></div>
-<div class="detail"><small>Participation</small><strong>Fashion Shows</strong></div>
-<div class="detail"><small>Talents</small><strong>Drawing & Dancing</strong></div>
-</div>
-</div>
+    <div class="about-text">
+      <p class="eyebrow">A Little About Me</p>
+
+      <h2 class="section-title">
+        Confidence is my<br>
+        favourite style.
+      </h2>
+
+      <p>
+        I am a fashion graduate with a strong interest in
+        modelling and creative presentation. I enjoy
+        exploring different styles, expressions and
+        opportunities in the fashion industry.
+      </p>
+
+      <p>
+        From traditional elegance to contemporary fashion,
+        I aspire to bring individuality, confidence and
+        creativity to every photoshoot and runway experience.
+      </p>
+
+      <div class="profile-details">
+
+        <div class="detail">
+          <small>Location</small>
+          <strong>Erode, Tamil Nadu</strong>
+        </div>
+
+        <div class="detail">
+          <small>Education</small>
+          <strong>Fashion Graduate</strong>
+        </div>
+
+        <div class="detail">
+          <small>Languages</small>
+          <strong>Tamil & English</strong>
+        </div>
+
+        <div class="detail">
+          <small>Experience</small>
+          <strong>Emerging Model</strong>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="portfolio" id="portfolio">
+  <div class="container">
+
+    <div class="section-heading">
+      <p class="eyebrow">Selected Looks</p>
+      <h2 class="section-title">The Portfolio</h2>
+      <p class="section-intro">
+        A collection of moments, expressions and personal
+        style through the lens.
+      </p>
+    </div>
+
+    <div class="gallery">
+
+      <div class="gallery-item">
+        <img src="images/photo-01.jpg" alt="Fashion portfolio photograph">
+        <div class="gallery-caption">Fashion Editorial</div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="images/photo-02.jpg" alt="Model portrait">
+        <div class="gallery-caption">Portrait</div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="images/photo-03.jpg" alt="Traditional fashion look">
+        <div class="gallery-caption">Traditional</div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="images/photo-04.jpg" alt="Lifestyle fashion look">
+        <div class="gallery-caption">Lifestyle</div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<section class="categories" id="categories">
+  <div class="container">
+
+    <p class="eyebrow">Creative Interests</p>
+    <h2 class="section-title">Areas of Expression</h2>
+
+    <p class="section-intro">
+      Exploring different styles and creative opportunities
+      across the modelling and fashion industry.
+    </p>
+
+    <div class="category-grid">
+
+      <div class="category">
+        <span class="category-number">01</span>
+        <h3>Fashion Modelling</h3>
+        <p>Editorial concepts and fashion presentation.</p>
+      </div>
+
+      <div class="category">
+        <span class="category-number">02</span>
+        <h3>Commercial</h3>
+        <p>Brand campaigns and promotional projects.</p>
+      </div>
+
+      <div class="category">
+        <span class="category-number">03</span>
+        <h3>Traditional</h3>
+        <p>Ethnic fashion and cultural styling.</p>
+      </div>
+
+      <div class="category">
+        <span class="category-number">04</span>
+        <h3>Western</h3>
+        <p>Contemporary fashion and modern looks.</p>
+      </div>
+
+      <div class="category">
+        <span class="category-number">05</span>
+        <h3>Bridal & Jewellery</h3>
+        <p>Bridal styling and jewellery showcases.</p>
+      </div>
+
+      <div class="category">
+        <span class="category-number">06</span>
+        <h3>Beauty & Lifestyle</h3>
+        <p>Beauty concepts and lifestyle shoots.</p>
+      </div>
+
+      <div class="category">
+        <span class="category-number">07</span>
+        <h3>Runway & Ramp Walk</h3>
+        <p>Fashion shows and runway presentation.</p>
+      </div>
+
+      <div class="category">
+        <span class="category-number">08</span>
+        <h3>Brand Promotions</h3>
+        <p>Creative promotional collaborations.</p>
+      </div>
+
+      <div class="category">
+        <span class="category-number">09</span>
+        <h3>Photoshoots</h3>
+        <p>Creative studio and outdoor concepts.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="experience">
+  <div class="container">
+    <p class="eyebrow">Every Experience Matters</p>
+
+    <h2 class="section-title">
+      Learning. Creating. Evolving.
+    </h2>
+
+    <p>
+      With previous photoshoot and fashion show experience,
+      every new opportunity is a chance to learn, grow and
+      express a unique creative identity.
+    </p>
+  </div>
 </section>
 
 <section class="contact" id="contact">
-<div class="wrap">
-<div class="eyebrow">04 — Get In Touch</div>
-<h2>Let's Create<br>Together.</h2>
-<p>
-Available for fashion shows, modelling opportunities,
-photoshoots, brand promotions and creative collaborations.
-</p>
+  <div class="container">
 
-<div class="contact-links">
-<a href="mailto:jjkuraloviya@gmail.com">Email</a>
-<a href="https://www.instagram.com/Kuraloviya_01/" target="_blank">Instagram</a>
-</div>
-</div>
+    <p class="eyebrow">Let's Connect</p>
+
+    <h2 class="section-title">
+      Let's Create Something<br>Beautiful.
+    </h2>
+
+    <p class="section-intro">
+      Open to modelling opportunities, photoshoots,
+      fashion shows and creative collaborations.
+    </p>
+
+    <div class="contact-box">
+
+      <a href="mailto:jjkuraloviya@gmail.com">
+        jjkuraloviya@gmail.com
+      </a>
+
+      <a href="https://www.instagram.com/Kuraloviya_01/"
+         target="_blank" rel="noopener noreferrer">
+        Instagram · @Kuraloviya_01
+      </a>
+
+      <br>
+
+      <a href="mailto:jjkuraloviya@gmail.com"
+         class="button button-primary">
+        Contact For Bookings
+      </a>
+
+    </div>
+  </div>
 </section>
 
 </main>
 
-<footer class="wrap">
-<span>© 2026 J J KURALOVIYA</span>
-<span>MODEL PORTFOLIO</span>
+<footer>
+  <div class="container">
+    <div class="footer-line"></div>
+    <p>© 2026 ALL RIGHTS RESERVED BY VEYORA VENTURES.</p>
+  </div>
 </footer>
 
 </body>
 </html>
-
